@@ -6,7 +6,7 @@
  && echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections \
  && apt-get --force-yes -y -qq install oracle-java8-installer \
  && apt-get clean`
-* bower (or remove line: `processResources.dependsOn 'bower'` in mtp-frontend/build.gradle)
+* bower (or run with `./gradlew clean distZip -PskipBower`)
 `apt-get install git` - if missing
 `apt-get install node`
 `apt-get install npm`
