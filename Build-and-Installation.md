@@ -12,10 +12,10 @@
 + `apt-get install npm`
 + `npm install -g bower`
 ## Cassandra
-`wget http://downloads.datastax.com/community/dsc-cassandra-2.1.11-bin.tar.gz`
-see [installTarball](http://docs.datastax.com/en/cassandra/2.2/cassandra/install/installTarball.html)
-see [configTOC](http://docs.datastax.com/en/cassandra/2.2/cassandra/configuration/configTOC.html)
-see [referenceStart](http://docs.datastax.com/en/cassandra/2.2/cassandra/initialize/referenceStartCprocess.html)
++ `wget http://downloads.datastax.com/community/dsc-cassandra-2.1.11-bin.tar.gz`
++ see [installTarball](http://docs.datastax.com/en/cassandra/2.2/cassandra/install/installTarball.html)
++ see [configTOC](http://docs.datastax.com/en/cassandra/2.2/cassandra/configuration/configTOC.html)
++ see [referenceStart](http://docs.datastax.com/en/cassandra/2.2/cassandra/initialize/referenceStartCprocess.html)
 
 # Build
 + `./gradlew clean distZip`
