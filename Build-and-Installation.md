@@ -6,11 +6,13 @@
  && echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections \
  && apt-get --force-yes -y -qq install oracle-java8-installer \
  && apt-get clean`
+
 ## bower (or run with `./gradlew clean distZip -PskipBower`)
 + `apt-get install git` - if missing
 + `apt-get install node`
 + `apt-get install npm`
 + `npm install -g bower`
+
 ## Cassandra
 + `wget http://downloads.datastax.com/community/dsc-cassandra-2.1.11-bin.tar.gz`
 + see [installTarball](http://docs.datastax.com/en/cassandra/2.2/cassandra/install/installTarball.html)
