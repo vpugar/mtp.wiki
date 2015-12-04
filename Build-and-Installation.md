@@ -1,17 +1,25 @@
 # Prerequisites
 ## Java 8
-+ `add-apt-repository ppa:webupd8team/java \
- && apt-get -q update \
- && apt-get --force-yes -y -qq upgrade \
- && echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections \
- && apt-get --force-yes -y -qq install oracle-java8-installer \
- && apt-get clean`
++ `sudo add-apt-repository ppa:webupd8team/java \
+ && sudo apt-get -q update \
+ && sudo apt-get --force-yes -y -qq upgrade \
+ && sudo echo debconf shared/accepted-oracle-license-v1-1 select true | debconf-set-selections \
+ && sudo apt-get --force-yes -y -qq install oracle-java8-installer \
+ && sudo apt-get clean`
 
-## bower (or run with `./gradlew clean distZip -PskipBower`)
-+ `apt-get install git` - if missing
-+ `apt-get install node`
-+ `apt-get install npm`
-+ `npm install -g bower`
+## nodejs
++ `sudo apt-get install git` - if missing
++ `sudo apt-get remove node` (remove Amateur Packet Radio Node program, if exists)
++ `sudo add-apt-repository ppa:chris-lea/node.js`
++ `sudo apt-get update`
++ `sudo apt-get install nodejs`
++ `sudo npm cache clean -f`
+
+## bower
++ `npm install bower -g`
+
+## grunt
++ `npm install grunt-cli -g `
 
 ## Cassandra
 + `wget http://downloads.datastax.com/community/dsc-cassandra-2.1.11-bin.tar.gz`
