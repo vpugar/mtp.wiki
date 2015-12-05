@@ -38,11 +38,14 @@
 + `./gradlew clean distZip`
 
 # Installation
+## Applications
 * `cd $WORK_HOME`
 * `gunzip $SRC_HOME/mtp-client/build/distributions/mtp-client-0.3.0.zip`
 * `gunzip $SRC_HOME/mtp-consumption/build/distributions/mtp-consumption-0.3.0.zip`
 * `gunzip $SRC_HOME/mtp-processor/build/distributions/mtp-processor-0.3.0.zip`
 * `gunzip $SRC_HOME/mtp-frontend/build/distributions/mtp-frontend-0.3.0.zip`
+## Database
+
 
 # Running
 ## Running in debug mode
