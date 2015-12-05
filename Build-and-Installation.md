@@ -22,10 +22,18 @@
 + `npm install grunt-cli -g `
 
 ## Cassandra
+* `cd $WORK_HOME`
 + `wget http://downloads.datastax.com/community/dsc-cassandra-2.1.11-bin.tar.gz`
++ `tar xzf dsc-cassandra-2.1.11-bin.tar.gz`
++ `./dsc-cassandra-2.1.11/bin/cassandra`
 + see [installTarball](http://docs.datastax.com/en/cassandra/2.2/cassandra/install/installTarball.html)
 + see [configTOC](http://docs.datastax.com/en/cassandra/2.2/cassandra/configuration/configTOC.html)
 + see [referenceStart](http://docs.datastax.com/en/cassandra/2.2/cassandra/initialize/referenceStartCprocess.html)
+
+## Spark
+* `cd $WORK_HOME` 
+* `wget http://ftp.carnet.hr/misc/apache/spark/spark-1.5.1/spark-1.5.1-bin-hadoop2.6.tgz`
+* `tar xzf spark-1.5.1-bin-hadoop2.6.tgz`
 
 # Build
 + `cd $SRC_HOME`
@@ -45,7 +53,14 @@
 * `gunzip $SRC_HOME/mtp-processor/build/distributions/mtp-processor-0.3.0.zip`
 * `gunzip $SRC_HOME/mtp-frontend/build/distributions/mtp-frontend-0.3.0.zip`
 ## Database
-
+* `cd $WORK_HOME`
+* `./dsc-cassandra-2.1.11/bin/cqlsh -f $SRC_HOME/mtp/mtp-model/src/main/cql/create_keyspace.cql`
+* `./dsc-cassandra-2.1.11/bin/cqlsh -f $SRC_HOME/mtp/mtp-model/src/main/cql/create_tables.cql`
+* `./dsc-cassandra-2.1.11/bin/cqlsh -f $SRC_HOME/mtp/mtp-model/src/main/cql/create_data.cql`
+## Load country data with spark
+* `cd $SRC_HOME/mtp/mtp-model/src/main/spark/countries`
+* `$WORK_HOME/spark-1.5.1-bin-hadoop2.6/bin/spark-shell --packages com.datastax.spark:spark-cassandra-connector_2.10:1.5.0-M2 --conf spark.cassandra.connection.host=localhost`
+* `:load ./`
 
 # Running
 ## Running in debug mode
