@@ -4,6 +4,6 @@ Welcome to the mtp wiki!
 * [3. Input-Description](https://github.com/vpugar/mtp/wiki/3.-Input-Description)
 * [4. Consumption](https://github.com/vpugar/mtp/wiki/4.-Consumption)
 * [5. Processor](https://github.com/vpugar/mtp/wiki/5.-Processor)
-* [6. Frontend](https://github.com/vpugar/mtp/wiki/5.-Processor)
-* [Screenshots](https://github.com/vpugar/mtp/wiki/Frontend#page-examples-and-screenshots)
+* [6. Frontend](https://github.com/vpugar/mtp/wiki/6.-Frontend)
+ * [Screenshots](https://github.com/vpugar/mtp/wiki/6.-Frontend#page-examples-and-screenshots)
 * [A. Build-and-Installation](https://github.com/vpugar/mtp/wiki/A.-Build-and-Installation)
