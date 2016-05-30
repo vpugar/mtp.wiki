@@ -52,11 +52,13 @@
 * `gunzip $SRC_HOME/mtp-consumption/build/distributions/mtp-consumption-0.3.0.zip`
 * `gunzip $SRC_HOME/mtp-processor/build/distributions/mtp-processor-0.3.0.zip`
 * `gunzip $SRC_HOME/mtp-frontend/build/distributions/mtp-frontend-0.3.0.zip`
+
 ## Database
 * `cd $WORK_HOME`
 * `./dsc-cassandra-2.1.11/bin/cqlsh -f $SRC_HOME/mtp/mtp-model/src/main/cql/create_keyspace.cql`
 * `./dsc-cassandra-2.1.11/bin/cqlsh -f $SRC_HOME/mtp/mtp-model/src/main/cql/create_tables.cql`
 * `./dsc-cassandra-2.1.11/bin/cqlsh -f $SRC_HOME/mtp/mtp-model/src/main/cql/create_data.cql`
+
 ## Load country data with spark
 * `cd $SRC_HOME/mtp/mtp-model/src/main/spark/countries`
 * `$WORK_HOME/spark-1.5.1-bin-hadoop2.6/bin/spark-shell --packages com.datastax.spark:spark-cassandra-connector_2.10:1.5.0-M2 --conf spark.cassandra.connection.host=localhost`
